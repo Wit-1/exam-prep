@@ -38,10 +38,11 @@ It fits scenarios like these:
 When generating questions and judging what to emphasize, rank only the materials the user has provided; skip missing categories without requiring a complete set:
 
 1. Topics explicitly emphasized by the instructor in class
-2. Instructor's courseware
-3. Past exam papers
-4. Regular homework / reading assignments
-5. Crash-course questions
+2. Instructor's question bank
+3. Instructor's courseware
+4. Past exam papers
+5. Regular homework / reading assignments
+6. Crash-course questions
 
 The instructor's emphasis may come from the user's account or annotations in the materials; do not treat ordinary courseware content as explicitly emphasized. AI-supplemented questions are outside this material ranking: use them only when materials are insufficient and label them clearly.
 
@@ -88,6 +89,7 @@ Strict file-level or page-level traceability is not required by default.
 However, keep lightweight category-level tags, for example:
 
 - `Source: Instructor's in-class emphasis`
+- `Source: Instructor question bank`
 - `Source: Instructor courseware`
 - `Source: Past exam papers`
 - `Source: Regular homework`
@@ -150,7 +152,7 @@ This repository is centered on a **rule-based Skill**:
 
 Invoke `$exam-prep` in an Agent that supports skill calls, then follow these three steps:
 
-1. **Give the Agent as many of your available materials as possible**, such as topics explicitly emphasized by the instructor in class, instructor courseware, past exam papers, regular homework / reading assignments, and crash-course questions. Materials are prioritized in that order; missing categories do not prevent getting started.
+1. **Give the Agent as many of your available materials as possible**, such as topics explicitly emphasized by the instructor in class, instructor's question bank, instructor courseware, past exam papers, regular homework / reading assignments, and crash-course questions. Materials are prioritized in that order; missing categories do not prevent getting started.
 2. **Tell the Agent about your current learning situation**, for example: "I have no background and need concepts and symbols explained from scratch," "I have studied the course once but am rusty on formulas and methods," or "I know the basics and only need key points and common pitfalls." You can also identify weak chapters and specify how detailed the explanations should be.
 3. **Ask the Agent to start organizing the materials**. Based on your materials and learning situation, it will clean the content, organize notes, and generate questions with answers and explanations suited to your background.
 
